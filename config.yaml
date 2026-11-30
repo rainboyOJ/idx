@@ -146,6 +146,10 @@ navigation:
       url: https://github.com/Rainboylvx/python-tutorial
       description: 我的教案
       icon: assets/icons/skill-icons_github-dark.svg
+    - title: my-prompts
+      url: https://github.com/Rainboylvx/my-prompts
+      description: 收集与使用的 prompt
+      icon: assets/icons/skill-icons_github-dark.svg
   - id: '6'
     title: 题单
     description: 按专题整理的刷题清单
