@@ -362,6 +362,10 @@ navigation:
       url: https://www.codedex.io/
       description: 各种语言 通过游戏入门
       icon: assets/icons/ea7ff8cdd8131e8e2d534bcc8e89a5fa.png
+    - title: 词光 · Word Atlas
+      url: https://0xlei.tech/words/
+      description: 雅思英语词汇学习，含插画、英美发音与间隔复习
+      icon: assets/icons/word-atlas.png
   - id: '9'
     title: Blog
     description: 常看的竞赛博客
