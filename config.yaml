@@ -519,6 +519,10 @@ navigation:
       url: https://algorithm-visualizer.org/
       description: 需要学习一下这个的语法,然后自己写动画
       icon: assets/icons/408f47e0f9ede0a9bed9d7c061f21871.png
+    - title: Qwerty Learner
+      url: https://qwerty.kaiyi.cool/
+      description: 专为键盘工作者设计的免费英语学习软件，结合打字练习与单词记忆，支持音标发音、默写模式、多样词库
+      icon: assets/icons/qwerty.png
   - id: '11'
     title: 资料
     description: CSP 真题与学习资料
